@@ -1,4 +1,5 @@
  ### Animals in the Nativity Scene ###
+
 The traditional Christmas Nativity scene has animals present
 
 <p align="center">
@@ -39,14 +40,14 @@ A Nativity scene with a motor vehicle, a tractor, and the Wise Men dropping in b
 Christmas, especially the Nativity, brings us back to earth. 
 The almost universal appeal of the Nativity is, I think,  at least partly due to its animal symbolism,  renewing our realization of our dependence on the natural world. 
 
-It is said that inclusion of animals in the Nativity scene was developed by St Francis of Assisi.  He did no invent it, it pre-dates him. But it is in line with the Francscan Tradition
+It is said that inclusion of animals in the Nativity scene was developed by St Francis of Assisi.  He did not invent it, it pre-dates him. But it is in line with the Franciscan Tradition
 
 <p align="center">
 <img src="https://github.com/nevillejackson/Unix/blob/main/Christmas/francis.png?raw=true">
 </p>
 
 
-This Christmas, let us consider the complexity of the human-animal bond, its cultural significance, and the empathy which it generates. It is an important par of out Christmas tradition.
+This Christmas, let us consider the complexity of the human-animal bond, its cultural significance, and the empathy which it generates. It is an important part of out Christmas tradition.
 
 Have a Happy Christmas everyone.
 Thank you all for your participation.
